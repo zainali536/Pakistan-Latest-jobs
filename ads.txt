@@ -1,0 +1,2 @@
+# Add your real Google AdSense publisher record after approval.
+# Example format: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
